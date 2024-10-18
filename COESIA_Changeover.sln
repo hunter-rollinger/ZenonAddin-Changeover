@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1401
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZA_R_Changeover_Service", "ZA_R_Changeover_Service\ZA_R_Changeover_Service.csproj", "{CAB314C5-3262-4248-AD37-5F4AAEE4B866}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZA_R_Changeover_LoadSelected", "ZA_R_Changeover_LoadSelected\ZA_R_Changeover_LoadSelected.csproj", "{BCE200A8-A636-4A74-A55A-4925E1E915A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZA_R_Changeover_Complete", "ZA_R_Changeover_Complete\ZA_R_Changeover_Complete.csproj", "{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZA_R_Changeover_Resume", "ZA_R_Changeover_Resume\ZA_R_Changeover_Resume.csproj", "{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZA_R_Changeover_SkipAll", "ZA_R_Changeover_SkipAll\ZA_R_Changeover_SkipAll.csproj", "{A48C6A59-A80B-4F73-929A-C6629BC895CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAB314C5-3262-4248-AD37-5F4AAEE4B866}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCE200A8-A636-4A74-A55A-4925E1E915A0}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACD2DCE8-C074-4C57-B96A-D1841A160EEF}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A50919CE-00F9-4C6A-BD9D-06FEC33472EC}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A48C6A59-A80B-4F73-929A-C6629BC895CC}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90E54A16-E1DD-4EA2-8BD6-30B13592CCC5}
+	EndGlobalSection
+EndGlobal
